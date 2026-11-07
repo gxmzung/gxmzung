@@ -25,6 +25,21 @@ My engineering interests center on **autonomous mission systems**, **reliable de
 > **Implemented ≠ Simulated ≠ Hardware-verified.**  
 > I document these boundaries explicitly rather than presenting prototypes as field-proven systems.
 
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gxmzung&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=gxmzung&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=gxmzung&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+
+</div>
+
+> GitHub activity reflects contributions, not actual coding hours. Rankings are third-party estimates.
+
 ## Featured Projects
 
 | Project | Engineering focus | Evidence boundary |
