@@ -26,20 +26,6 @@ My engineering interests center on **autonomous mission systems**, **reliable de
 > I document these boundaries explicitly rather than presenting prototypes as field-proven systems.
 
 
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gxmzung&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=gxmzung&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=gxmzung&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
-
-</div>
-
-> GitHub activity reflects contributions, not actual coding hours. Rankings are third-party estimates.
-
 ## Featured Projects
 
 | Project | Engineering focus | Evidence boundary |
@@ -52,6 +38,23 @@ My engineering interests center on **autonomous mission systems**, **reliable de
 | [RescueMap OS](https://github.com/gxmzung/rescuemap-os) | React/FastAPI disaster-response information and mapping | Prototype; not an emergency-service replacement |
 
 Each repository contains its own implementation scope, architecture, limitations, and available verification notes. A feature described as planned is not necessarily implemented.
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/gxmzung">
+  <img height="170" alt="GitHub contribution statistics and unofficial rank" src="https://github-stats-extended.vercel.app/api?username=gxmzung&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/gxmzung?tab=repositories">
+  <img height="170" alt="Most used repository languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gxmzung&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</a>
+
+<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=gxmzung&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<sub>GitHub contributions are not coding hours. Language shares reflect repository code, not proficiency; third-party ranks are unofficial and may be delayed.</sub>
 
 ## Engineering Experience
 
