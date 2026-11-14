@@ -2,12 +2,12 @@
 
 # Youngjun Lee · 이영준
 
-### Embedded Systems · UAV / Robotics · Mission Software · Systems Integration
+### Embedded Systems · Disaster Response R&D · UAV / Robotics · Systems Integration
 
 **Computer Engineering @ Pai Chai University**  
-**R&D Researcher @ ToBeUnicorn · Founder & Lead @ PAICHAI NEXUS**
+**R&D Researcher @ ToBeUnicorn · Founder & Lab Lead @ PAICHAI NEXUS**
 
-I build and verify systems connecting **hardware, software, communications, and real-world operations**.
+I build, integrate, and verify systems connecting **hardware, software, communications, geospatial data, and field operations**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-gxmzung-181717?logo=github)](https://github.com/gxmzung)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Youngjun_Lee-0A66C2?logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
@@ -18,26 +18,66 @@ I build and verify systems connecting **hardware, software, communications, and 
 
 ## About
 
-I'm a computer engineering student and R&D practitioner working across embedded systems, UAV/GCS telemetry, GNSS/RTK, and field-oriented software integration.
+I'm a computer engineering student and industry R&D practitioner working across **embedded systems, UAV/GCS telemetry, GNSS/RTK, disaster-response software, geospatial analysis, and systems integration**.
 
-My engineering interests center on **autonomous mission systems**, **reliable device-to-service data flows**, and **verification under operational constraints**. I also lead **PAICHAI NEXUS**, a student-led interdisciplinary project organization.
+At **ToBeUnicorn**, my work spans forest-disaster monitoring, telemetry and device interfaces, GIS/terrain analysis, digital-twin integration, and control software. I also contribute to **Police Lab 3.0** software requirements and development planning. I founded **PAICHAI NEXUS**, a student-led interdisciplinary organization connecting engineering with design, healthcare, business, and other domains.
 
-> **Implemented ≠ Simulated ≠ Hardware-verified.**  
-> I document these boundaries explicitly rather than presenting prototypes as field-proven systems.
+> **Designed ≠ Implemented ≠ Simulated ≠ Hardware-verified ≠ Field-validated.**  
+> I document these boundaries explicitly and do not present prototypes as operationally proven systems.
 
+---
 
-## Featured Projects
+## Current Research & Development
+
+### Forest-Disaster Response Systems — ToBeUnicorn
+
+Research and engineering work on integrated information flows among field equipment, communications, geographic data, and operator-facing software.
+
+- **Telemetry & integration:** UAV/GCS and field-equipment data interfaces, GNSS/RTK, event/time ordering, and device status.
+- **GIS & RF screening:** DEM-based terrain/LOS analysis, FSPL and link budgets, and relative relay-candidate assessment.
+- **Monitoring & visualization:** disaster-response dashboard prototypes, map-based situational awareness, and digital-twin integration interfaces.
+- **Verification:** synthetic-data experiments, automated tests, interface contracts, reproducible evidence, and explicit constraints.
+
+**Evidence boundary:** Software tests and simulated analyses are not proof of field RF coverage, hardware interoperability, or operational deployment.
+
+### Police Lab 3.0 — Software R&D Planning (In Progress)
+
+Contributing to software-oriented **requirements definition, input/interface analysis, architecture planning, performance criteria, and verification planning** for police-technology R&D.
+
+This section describes the **planning and requirements work currently documented**, not a completed acoustic-AI product or field-validated police system. Non-public technical details are intentionally omitted.
+
+---
+
+## Featured Engineering Projects
+
+### Disaster Response, GIS & Digital Twin
 
 | Project | Engineering focus | Evidence boundary |
 | --- | --- | --- |
-| [VTOL Autonomy Lab](https://github.com/gxmzung/vtol-autonomy-lab) | PX4/MAVSDK mission architecture, failsafe supervision, fault injection | Research / simulation / software verification |
-| [SkyEdge VTOL](https://github.com/gxmzung/skyedge_vtol) | ROS 2/PX4 mission stack, telemetry health, integration and CI | Competition prototype; flight verification separately scoped |
-| [BioDockLab](https://github.com/gxmzung/BioDockLab) | Bio-research workflow, Raspberry Pi exhibition prototype, dashboards | MVP / prototype; 2026 competition top prize |
-| [SiteLink Scout](https://github.com/gxmzung/sitelink-scout) | ESP32 Wi-Fi measurements, FastAPI, SQLite, React field console | Prototype; prediction and field evidence distinguished |
-| [Paejae Pick 2.0](https://github.com/gxmzung/paejae-pick-2-app) | Flutter smart-campus MVP, real-device QA, mobility UI concepts | Mobile MVP; autonomous mobility simulated |
-| [RescueMap OS](https://github.com/gxmzung/rescuemap-os) | React/FastAPI disaster-response information and mapping | Prototype; not an emergency-service replacement |
+| [Landslide AI & GIS Analysis](https://github.com/gxmzung/forest-landslide-ai-analysis) | Python/FastAPI, GeoJSON, DEM, LOS, link budgets, relay comparisons | Software/synthetic-data verification; AI risk prediction not implemented |
+| [Landslide Digital Twin](https://github.com/gxmzung/forest-landslide-digital-twin) | Telemetry, device state, GIS, DXF and monitoring interfaces | Local simulated prototype; field integration separately scoped |
+| [Forest Disaster Dashboard](https://github.com/gxmzung/forest-front-wildfire) | React, TypeScript, MapLibre, operational-map UX | Prototype and simulated demo; not official user acceptance |
+| [3D Terrain DXF Validation](https://github.com/gxmzung/forest-3d-terrain-dxf-validation) | Mesh/DXF generation, streaming validation and CSV coordinate checks | Independent synthetic-data testing; CAD import separately scoped |
 
-Each repository contains its own implementation scope, architecture, limitations, and available verification notes. A feature described as planned is not necessarily implemented.
+### UAV, Embedded Systems & Mission Software
+
+| Project | Engineering focus | Evidence boundary |
+| --- | --- | --- |
+| [VTOL Autonomy Lab](https://github.com/gxmzung/vtol-autonomy-lab) | PX4/MAVSDK mission logic, failsafe and fault injection | Research, simulation and software testing |
+| [SkyEdge VTOL](https://github.com/gxmzung/skyedge_vtol) | ROS 2/PX4, telemetry health, integration and CI | Competition prototype; flight validation separately scoped |
+| [SiteLink Scout](https://github.com/gxmzung/sitelink-scout) | ESP32 Wi-Fi measurements, FastAPI, SQLite, React console | Prototype; field evidence and predictions distinguished |
+
+### Applications & Interdisciplinary Work
+
+| Project | Engineering focus | Evidence boundary |
+| --- | --- | --- |
+| [NEXUS Event Platform](https://github.com/gxmzung/nexus-event-platform) | QR attendance, voting, evaluation and event operations | Implemented code; operating-environment validation separately scoped |
+| [SafeCampus SIM](https://github.com/gxmzung/paichai-safecampus-sim) | Evacuation, congestion and communication-failure simulation | Research design/in progress; not real P2P mesh communication |
+| [BioDockLab](https://github.com/gxmzung/BioDockLab) | Bio × AI workflow, Raspberry Pi exhibition MVP, dashboards | Competition prototype; 2026 award |
+
+Repositories document scope, implementation details, available test evidence, and limitations. **Planned features are not counted as completed capabilities.**
+
+---
 
 ## GitHub Activity
 
@@ -54,15 +94,19 @@ Each repository contains its own implementation scope, architecture, limitations
 
 </div>
 
-<sub>GitHub contributions are not coding hours. Language shares reflect repository code, not proficiency; third-party ranks are unofficial and may be delayed.</sub>
+<sub>Contributions are not coding hours. Language shares reflect repository contents, not proficiency; third-party rankings are unofficial and may be delayed.</sub>
+
+---
 
 ## Engineering Experience
 
 **Industry R&D — ToBeUnicorn**  
-Work areas include disaster-response control interfaces, UAV/GCS telemetry, GNSS/RTK positioning, field gateways, communication troubleshooting, and systems integration. Public descriptions intentionally omit non-public implementation details and operational data.
+Disaster-response software integration, UAV/GCS and field telemetry, GNSS/RTK, GIS/terrain analysis, RF screening, digital-twin interfaces, testing and documentation. Current work also includes police-technology software requirements and development planning. Public descriptions exclude restricted source code, credentials, operational data, and non-public project details.
 
-**Interdisciplinary Technical Leadership — PAICHAI NEXUS**  
-Founded and lead a student-driven interdisciplinary organization coordinating engineering, design, business, and domain-specific research projects. Activities include prototype development, academic research, field interviews, and technical collaboration.
+**Founder & Lab Lead — PAICHAI NEXUS**  
+Founded and lead a student-driven interdisciplinary organization coordinating engineering, design, healthcare, business, and domain research. Activities include prototype development, academic projects, field interviews, event systems, and technical collaboration.
+
+---
 
 ## Selected Achievements
 
@@ -72,27 +116,37 @@ Founded and lead a student-driven interdisciplinary organization coordinating en
 - **2026 Intelligent Innovation Idea Competition:** Encouragement Award (장려상)
 - **24th Korea Robot Aircraft Competition:** Passed first preliminary round (not a final award)
 
+---
+
 ## Technical Focus
 
-| Domain | Tools and technologies |
+| Domain | Tools and methods |
 | --- | --- |
 | **Core** | C, C++, Python, Linux |
 | **Robotics / UAV** | ROS 2, PX4, MAVLink, MAVSDK |
 | **Embedded / Communication** | UART, CAN, RS485, GNSS/RTK, NMEA, NTRIP, RTCM |
-| **Applications / Integration** | FastAPI, REST, WebSocket, React, TypeScript, SQLite, PostgreSQL |
-| **Engineering workflow** | Git, CI, simulation, test automation, hardware–software integration |
+| **GIS / Geospatial** | GeoJSON, GeoPandas, Rasterio/GDAL, DEM, coordinate transformations |
+| **RF / Telemetry Analysis** | LOS, FSPL, link budgets, Fresnel clearance, telemetry processing |
+| **Backend / Data** | FastAPI, REST, WebSocket, Node.js, SQLite, PostgreSQL/PostGIS |
+| **Frontend / Visualization** | React, TypeScript, MapLibre GL JS |
+| **Numerical / AI Experiments** | SciPy, scikit-learn, PyTorch |
+| **Engineering Workflow** | Git, CI, automated tests, simulation, interface and integration verification |
 
-*Tools listed here reflect experience across projects; proficiency and verification depth vary by project.*
+*Technologies reflect experience across different projects; experimental use is not the same as production expertise.*
+
+---
 
 ## Engineering Principles
 
-**Problem → Requirements → Interfaces → Implementation → Failure cases → Tests → Evidence**
+**Problem → Requirements → Architecture → Interfaces → Implementation → Failure Cases → Tests → Evidence**
 
-I prioritize reproducible experiments, explicit failure handling, honest verification status, and clear communication between engineering disciplines.
+I prioritize reproducible experiments, reliable data contracts, explicit failure handling, honest verification status, and clear communication across engineering disciplines.
+
+---
 
 ## Contact
 
 - **GitHub:** [github.com/gxmzung](https://github.com/gxmzung)
 - **LinkedIn:** [youngjoon-gamjeong](https://www.linkedin.com/in/youngjoon-gamjeong/)
 
-<sub>Detailed project history and additional competition participation are maintained in project repositories rather than duplicated in this profile.</sub>
+<sub>Project participation does not imply sole authorship. Company and collaborative research outputs are attributed within their permitted public disclosure boundaries.</sub>
