@@ -64,7 +64,7 @@ This section describes the **planning and requirements work currently documented
 | Project | Engineering focus | Evidence boundary |
 | --- | --- | --- |
 | [VTOL Autonomy Lab](https://github.com/gxmzung/vtol-autonomy-lab) | PX4/MAVSDK mission logic, failsafe and fault injection | Research, simulation and software testing |
-| [VTOL Mission Systems](https://github.com/gxmzung/skyedge_vtol) | ROS 2/PX4 mission interfaces, telemetry fail-safe checks, offline CI | Research prototype; PX4/SITL and real-flight validation not claimed |
+| [VTOL Mission Systems](https://github.com/gxmzung/vtol-mission-systems) | ROS 2/PX4 mission interfaces, telemetry fail-safe checks, offline CI | Research prototype; PX4/SITL and real-flight validation not claimed |
 | [SiteLink Scout](https://github.com/gxmzung/sitelink-scout) | ESP32 Wi-Fi measurements, FastAPI, SQLite, React console | Prototype; field evidence and predictions distinguished |
 
 ### Applications & Interdisciplinary Work
