@@ -150,3 +150,4 @@ I prioritize reproducible experiments, reliable data contracts, explicit failure
 - **LinkedIn:** [youngjoon-gamjeong](https://www.linkedin.com/in/youngjoon-gamjeong/)
 
 <sub>Project participation does not imply sole authorship. Company and collaborative research outputs are attributed within their permitted public disclosure boundaries.</sub>
+
