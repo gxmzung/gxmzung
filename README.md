@@ -12,7 +12,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-gxmzung-181717?style=for-the-badge&logo=github)](https://github.com/gxmzung)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-YoungJoon_Lee-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
 [![Technical Blog](https://img.shields.io/badge/Technical_Blog-Tistory-FF5544?style=for-the-badge)](https://youngjunlee.tistory.com/)
-[![CV](https://img.shields.io/badge/Curriculum_Vitae-Available_on_Request-334155?style=for-the-badge)](#curriculum-vitae--contact)
+
 
 </div>
 
@@ -107,7 +107,6 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 | **Landslide Digital Twin** | Telemetry, device state, GIS and digital-twin interfaces | Private prototype; field integration unverified |
 | **3D Terrain DXF Validation** | Terrain mesh/DXF and coordinate validation | Private prototype; CAD and field validation separately scoped |
 
-<sub>Private projects are listed descriptively, without nonfunctional repository links or a claim that company-owned code is publicly licensed.</sub>
 
 ### 04 · Applications & Interdisciplinary Engineering
 
@@ -119,7 +118,6 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 | **CampusCall** | Demand-responsive campus mobility, dispatch and fleet planning | Competition planning / feasibility; not autonomous-vehicle deployment |
 | **SMART FLOW** | Arduino Mega 2560, nutrient sensing and automated hydroponic control | Undergraduate engineering design project |
 
-**Attribution:** SPATIALINK is collaborative work with Haeum Park (architecture). Company and student-team projects do not imply sole authorship. Individual contributions should be read alongside each project's documentation.
 
 ---
 
@@ -193,13 +191,6 @@ Simulation / hardware / field evidence
 Results / limitations / next iteration
 ```
 
-| Verification level | What it actually establishes |
-|:--|:--|
-| **Design only** | Architecture or planned feature; not an implementation claim |
-| **Software verified** | Automated tests under documented inputs and environment |
-| **Simulation / synthetic** | Model or generated-data behavior, not field performance |
-| **Hardware verified** | Identified physical devices tested under recorded conditions |
-| **Field validated** | Measured results in intended operational conditions against acceptance criteria |
 
 I prioritize reproducibility, traceable requirements, explicit failure handling, baseline comparison, negative-result reporting, and honest maturity boundaries.
 
@@ -223,9 +214,8 @@ I prioritize reproducibility, traceable requirements, explicit failure handling,
 
 ---
 
-## Curriculum Vitae & Contact
+## Contact
 
-- **Curriculum Vitae:** Detailed academic CV maintained separately; a public redacted version can be linked after review.
 - **GitHub:** [github.com/gxmzung](https://github.com/gxmzung)
 - **LinkedIn:** [YoungJoon Lee](https://www.linkedin.com/in/youngjoon-gamjeong/)
 - **Technical blog:** [youngjunlee.tistory.com](https://youngjunlee.tistory.com/)
