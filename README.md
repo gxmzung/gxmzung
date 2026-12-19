@@ -133,8 +133,8 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 | Future Career Exploration & Planning Program | **BioDockLab** | **최우수상** |
 | 4th Smart ICT Convergence Makerthon | **NEXUS NEST** | **최우수상** |
 | S.T.E.P. Startup Competition | **CampusCall** | **최우수상** |
+| Career Development Roadmap Activity Report | Career planning | **최우수상** |
 | Regional Community Problem-Solving & Social Venture Hackathon | Social venture project | **우수상** |
-| Career Development Roadmap Activity Report | Career planning | **우수상** |
 | Intelligent Innovation Idea Competition | Smart campus / city concept | **장려상** |
 | 2nd National University Student Social Enterprise Best Practice Competition | Social enterprise case | **장려상** |
 
