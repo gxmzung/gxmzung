@@ -7,7 +7,7 @@
 **Computer Engineering @ Pai Chai University**  
 **Senior Researcher @ ToBeUnicorn · Founder & Lab Lead @ PAICHAI NEXUS**
 
-*Bridging hardware, software, and communications through system design, integration, and verification..*
+*Bridging hardware, software, and communications through system design, integration, and verification.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-gxmzung-181717?style=for-the-badge&logo=github)](https://github.com/gxmzung)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-YoungJoon_Lee-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
@@ -24,24 +24,17 @@ I am a computer engineering undergraduate and industry R&D practitioner with exp
 
 My engineering background began with **circuit design, PCB development, hardware testing, and production engineering**. I now work on connecting field devices, communication networks, computational models, backend services, and operator-facing software.
 
-My longer-term research interests are **intelligent wireless networking, UAV-assisted communications, distributed / edge intelligence, and network optimization**. These are research directions—not claims of established expertise.
-
-> **Designed ≠ Implemented ≠ Software-tested ≠ Simulated ≠ Hardware-verified ≠ Field-validated.**  
-> I distinguish planned features, experimental models, working code, and measured evidence.
-
----
+My research direction connects **intelligent wireless networks, UAV-assisted communications, distributed and edge AI, and autonomous systems**. I am particularly interested in how **6G / AI-native networking, non-terrestrial networks (NTN), and semantic communications** can improve connectivity, coordination, and information efficiency in dynamic environments.
 
 ## Research Interests & Technical Direction
 
 | Research area | Current focus |
 |:--|:--|
-| **Intelligent Wireless Networks** | Heterogeneous networks, telemetry reliability, RF propagation, coverage and resource constraints |
-| **UAV-Assisted Communications** | Mission-state verification, GCS interfaces, communication relay concepts and failure handling |
+| **Intelligent Wireless Networks & 6G** | AI-native network architectures, heterogeneous networking, reliability and adaptive resource allocation |
+| **UAV / NTN Communications** | UAV-assisted connectivity, aerial relays, non-terrestrial networks, coverage and mobility management |
 | **Embedded & Autonomous Systems** | C/C++, embedded Linux, device protocols, ROS 2/PX4 research interfaces |
-| **Distributed Systems & Edge AI** | Data contracts, networked sensing, reproducible GPU experiments and future edge inference |
-| **Geospatial Engineering** | DEM, terrain analysis, coordinate systems, LOS and map-based decision support |
-
-<sub>Future interests include 6G / AI-native networking, NTN and semantic communications. These are not presented as completed research contributions.</sub>
+| **Distributed Intelligence & Edge AI** | Distributed inference, edge computing, networked sensing and communication–computation trade-offs |
+| **Semantic & Goal-Oriented Communications** | Task-aware information exchange, semantic representations and communication efficiency |
 
 ---
 
@@ -56,9 +49,7 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 - **Monitoring systems:** React/MapLibre interfaces, backend API integration, map-based operational views and digital-twin concepts.
 - **Verification:** software tests, synthetic data, interface contracts, failure handling and technical documentation.
 
-**Evidence boundary:** software tests and propagation models do not demonstrate actual field coverage, hardware interoperability or operational acceptance.
-
-### Other Industrial Research Contributions
+### Additional Industrial Research
 
 | Area | Contribution | Current boundary |
 |:--|:--|:--|
@@ -67,7 +58,6 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 | **Water-infrastructure monitoring** | NVR/video data acquisition, connectivity checks and AI-analysis integration preparation | Data/integration work; no claim of deployed AI surveillance |
 | **Optical security / smart glasses** | Experimental software, imaging concepts, OCR workflow and test planning | Early-stage research; optical effectiveness not established |
 
-<sub>Company/customer projects are summarized only at a high level. Non-public source code, equipment details, operational data and restricted results are excluded.</sub>
 
 ---
 
@@ -144,7 +134,6 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 - **Korea Student UAM Olympiad:** qualified for final round; did not participate in finals.
 - **17th LH Land & Urban Technology Competition:** passed first screening; did not participate in second round.
 
-<sub>Award labels use the Korean ranks reported in existing profile and CV records. Formal English event titles and award-certificate wording may be standardized against the original certificates.</sub>
 
 ---
 
@@ -162,7 +151,6 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 | **AI / Numerical** | PyTorch, CUDA, SciPy, scikit-learn |
 | **Engineering Operations** | Git/GitHub, Docker, CI, automated tests, Linux, AWS EC2, technical documentation |
 
-<sub>Applied or experimental use of a tool is not equivalent to production expertise or independently validated research.</sub>
 
 ---
 
@@ -215,7 +203,6 @@ I prioritize reproducibility, traceable requirements, explicit failure handling,
 
 </div>
 
-<sub>Contribution counts are not coding hours. Language proportions are not proficiency measures. Third-party statistics may be incomplete or delayed.</sub>
 
 ---
 
@@ -230,6 +217,6 @@ I prioritize reproducibility, traceable requirements, explicit failure handling,
 
 ---
 
-<sub>Engineering evidence over inflated claims · Individual and collaborative contributions distinguished · Updated December 2026</sub>
+<sub>Embedded Systems · Intelligent Communications · Autonomous Systems · Applied R&D | December 2026</sub>
 
 </div>
