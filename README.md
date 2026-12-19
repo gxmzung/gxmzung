@@ -26,15 +26,32 @@ My engineering background began with **circuit design, PCB development, hardware
 
 My research direction connects **intelligent wireless networks, UAV-assisted communications, distributed and edge AI, and autonomous systems**. I am particularly interested in how **6G / AI-native networking, non-terrestrial networks (NTN), and semantic communications** can improve connectivity, coordination, and information efficiency in dynamic environments.
 
-## Research Interests & Technical Direction
+## Research Background
 
-| Research area | Current focus |
-|:--|:--|
-| **Intelligent Wireless Networks & 6G** | AI-native network architectures, heterogeneous networking, reliability and adaptive resource allocation |
-| **UAV / NTN Communications** | UAV-assisted connectivity, aerial relays, non-terrestrial networks, coverage and mobility management |
-| **Embedded & Autonomous Systems** | C/C++, embedded Linux, device protocols, ROS 2/PX4 research interfaces |
-| **Distributed Intelligence & Edge AI** | Distributed inference, edge computing, networked sensing and communication–computation trade-offs |
-| **Semantic & Goal-Oriented Communications** | Task-aware information exchange, semantic representations and communication efficiency |
+My research interests have evolved from **electronic hardware engineering, embedded systems, and hardware–software integration** toward **wireless communications and intelligent networking**, informed by industrial R&D experience in UAV systems, IoT, heterogeneous communication networks, and aerial base station deployment.
+
+I am particularly interested in developing communication systems that adapt to changing environmental conditions and resource constraints, with an emphasis on **mathematical modeling, RF propagation, and network optimization**.
+
+## Research Interests
+
+### Wireless Communications & Intelligent Networking
+- Intelligent Wireless Networks
+- IoT and Heterogeneous Networks
+- RF Propagation and Coverage Analysis
+- Network Resource Allocation and Optimization
+
+### Distributed Systems & Edge Intelligence
+- Distributed Computing
+- Edge AI and Edge Computing
+- Intelligent Networked Systems
+
+### Aerial Communication Systems
+- UAV-Assisted Communications
+- Non-Terrestrial Networks (NTN)
+
+### Long-Term Research Interests
+- 6G and AI-Native Networking
+- Semantic Communications
 
 ---
 
