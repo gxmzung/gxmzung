@@ -2,172 +2,234 @@
 
 # YoungJoon Lee · 이영준
 
-### Embedded Systems × Intelligent Wireless Networks × Autonomous Systems
+### Embedded Systems · Intelligent Wireless Networks · UAV / Robotics · Disaster Response R&D
 
-**Computer Engineering · Pai Chai University**  
-**Senior Researcher · ToBeUnicorn | Founder & Lab Lead · PAICHAI NEXUS**
+**Computer Engineering @ Pai Chai University**  
+**Senior Researcher @ ToBeUnicorn · Founder & Lab Lead @ PAICHAI NEXUS**
 
-*Building systems that connect hardware, communications, software, and real-world constraints.*
+*From electronic circuits and embedded devices to networked autonomous systems — designing, integrating, and verifying the complete system.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-gxmzung-181717?style=for-the-badge&logo=github)](https://github.com/gxmzung)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
-[![Research Notes](https://img.shields.io/badge/Research_Notes-Tistory-FF5544?style=for-the-badge)](https://youngjunlee.tistory.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-YoungJoon_Lee-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
+[![Technical Blog](https://img.shields.io/badge/Technical_Blog-Tistory-FF5544?style=for-the-badge)](https://youngjunlee.tistory.com/)
+[![CV](https://img.shields.io/badge/Curriculum_Vitae-Available_on_Request-334155?style=for-the-badge)](#curriculum-vitae--contact)
 
 </div>
 
 ---
 
-## 01 / Research Profile
+## About Me
 
-I am a computer engineering undergraduate and industry R&D researcher with a background in **electronic hardware, embedded systems, UAV telemetry, geospatial analysis, and systems integration**.
+I am a computer engineering undergraduate and industry R&D practitioner with experience spanning **electronic hardware, embedded systems, UAV/GCS telemetry, GNSS/RTK, geospatial computing, heterogeneous communications, and system integration**.
 
-My research interests are converging on **intelligent wireless networking**, **UAV-assisted communications**, and **distributed / edge intelligence**. I focus on connecting theoretical models to reproducible experiments while distinguishing what has been designed, implemented, tested, and validated in the field.
+My engineering background began with **circuit design, PCB development, hardware testing, and production engineering**. I now work on connecting field devices, communication networks, computational models, backend services, and operator-facing software.
 
-> **Design ≠ Implementation ≠ Simulation ≠ Hardware verification ≠ Field validation.**  
-> Every project should make its evidence level and limitations explicit.
+My longer-term research interests are **intelligent wireless networking, UAV-assisted communications, distributed / edge intelligence, and network optimization**. These are research directions—not claims of established expertise.
+
+> **Designed ≠ Implemented ≠ Software-tested ≠ Simulated ≠ Hardware-verified ≠ Field-validated.**  
+> I distinguish planned features, experimental models, working code, and measured evidence.
+
+---
+
+## Research Interests & Technical Direction
+
+| Research area | Current focus |
+|:--|:--|
+| **Intelligent Wireless Networks** | Heterogeneous networks, telemetry reliability, RF propagation, coverage and resource constraints |
+| **UAV-Assisted Communications** | Mission-state verification, GCS interfaces, communication relay concepts and failure handling |
+| **Embedded & Autonomous Systems** | C/C++, embedded Linux, device protocols, ROS 2/PX4 research interfaces |
+| **Distributed Systems & Edge AI** | Data contracts, networked sensing, reproducible GPU experiments and future edge inference |
+| **Geospatial Engineering** | DEM, terrain analysis, coordinate systems, LOS and map-based decision support |
+
+<sub>Future interests include 6G / AI-native networking, NTN and semantic communications. These are not presented as completed research contributions.</sub>
+
+---
+
+## Current Industrial R&D
+
+### Forest-Disaster Response & Emergency Communications · ToBeUnicorn
+
+Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, communication interfaces, and disaster monitoring software.
+
+- **Telemetry & integration:** device identity, timestamps, equipment state, UAV/GCS interfaces and heterogeneous data paths.
+- **Terrain & communications:** DEM, line-of-sight, Fresnel clearance, FSPL and link-budget screening.
+- **Monitoring systems:** React/MapLibre interfaces, backend API integration, map-based operational views and digital-twin concepts.
+- **Verification:** software tests, synthetic data, interface contracts, failure handling and technical documentation.
+
+**Evidence boundary:** software tests and propagation models do not demonstrate actual field coverage, hardware interoperability or operational acceptance.
+
+### Other Industrial Research Contributions
+
+| Area | Contribution | Current boundary |
+|:--|:--|:--|
+| **Aerial relay / deployment research** | Terrain, accessibility, environmental constraints, aerostat physics and RF modeling | Computational / software validation; no claim of field RF verification |
+| **Police Lab 3.0** | Software requirements, interface analysis, architecture and verification planning | Planning work; not a deployed police technology |
+| **Water-infrastructure monitoring** | NVR/video data acquisition, connectivity checks and AI-analysis integration preparation | Data/integration work; no claim of deployed AI surveillance |
+| **Optical security / smart glasses** | Experimental software, imaging concepts, OCR workflow and test planning | Early-stage research; optical effectiveness not established |
+
+<sub>Company/customer projects are summarized only at a high level. Non-public source code, equipment details, operational data and restricted results are excluded.</sub>
+
+---
+
+## Featured Engineering Projects
+
+### 01 · UAV, Robotics & Mission Verification
+
+| Project | Engineering focus | Evidence boundary |
+|:--|:--|:--|
+| **[PX4 Fault-Aware Mission Verification](https://github.com/gxmzung/px4-fault-aware-mission-verification)** | C++20 state machine, command guards, telemetry health, deterministic fault injection | Repository reports **71 tests / 180 assertions**; no PX4/SITL/HITL/flight tests |
+| **[VTOL Mission Systems](https://github.com/gxmzung/vtol-mission-systems)** | ROS 2 mission scaffolds, telemetry fail-safe, synthetic DDS recorder and offline CI | Software / mock tests; live PX4 SITL unverified |
+| **[VTOL Autonomy Lab](https://github.com/gxmzung/vtol-autonomy-lab)** | PX4/MAVSDK mission logic and fault scenarios | Research software; not flight validated |
+| **[Drone/GCS Telemetry Uplink](https://github.com/gxmzung/drone-gcs-telemetry-uplink)** | Telemetry integration and communication workflow | Refer to repository for exact implementation and test scope |
+
+### 02 · Wireless, Embedded & Systems Engineering
+
+| Project | Engineering focus | Evidence boundary |
+|:--|:--|:--|
+| **[SPATIALINK](https://github.com/gxmzung/sitelink-scout)** | Architecture × wireless research; ESP32, FastAPI, SQLite, React | Software/synthetic E2E; campus RF field study pending |
+| **[Telemetry Packet Parser — C](https://github.com/gxmzung/telemetry-packet-parser-c)** | Binary telemetry parsing in C | Repository-level implementation and tests |
+| **[Field Operations Diagnostic Suite](https://github.com/gxmzung/fieldops-embedded-diagnostic-suite)** | Embedded diagnostics and interface tooling | See repository verification documentation |
+| **[AI GPU Optimization Lab](https://github.com/gxmzung/ai-gpu-lab)** | RTX 4060 / PyTorch CUDA; FP32/FP16/BF16 and repeatability experiments | Preliminary local benchmark, not end-to-end AI inference or a novel algorithm |
+
+### 03 · Disaster Response, GIS & Digital Twin
+
+| Project | Engineering focus | Evidence boundary |
+|:--|:--|:--|
+| **[Forest Disaster Dashboard](https://github.com/gxmzung/forest-front-wildfire)** | React, TypeScript, MapLibre, incident/asset maps, degraded-state handling | Software prototype; institutional user acceptance not claimed |
+| **Landslide AI & GIS Analysis** | DEM/GIS, terrain analysis and communication screening | Private research repository; synthetic/software verification, not validated AI risk prediction |
+| **Landslide Digital Twin** | Telemetry, device state, GIS and digital-twin interfaces | Private prototype; field integration unverified |
+| **3D Terrain DXF Validation** | Terrain mesh/DXF and coordinate validation | Private prototype; CAD and field validation separately scoped |
+
+<sub>Private projects are listed descriptively, without nonfunctional repository links or a claim that company-owned code is publicly licensed.</sub>
+
+### 04 · Applications & Interdisciplinary Engineering
+
+| Project | Engineering focus | Evidence boundary |
+|:--|:--|:--|
+| **[BioDockLab](https://github.com/gxmzung/BioDockLab)** | Bio × AI workflow, research dashboard, exhibition prototype | Competition-stage prototype; biological/model validity not established |
+| **[Paejae Pick 2.0](https://github.com/gxmzung/paejae-pick-2-app)** | Campus information application and collaborative development | Academic project; deployment status separately scoped |
+| **NEXUS NEST** | IoT safety, embedded sensing and digital-twin concepts | Interdisciplinary makerthon prototype |
+| **CampusCall** | Demand-responsive campus mobility, dispatch and fleet planning | Competition planning / feasibility; not autonomous-vehicle deployment |
+| **SMART FLOW** | Arduino Mega 2560, nutrient sensing and automated hydroponic control | Undergraduate engineering design project |
+
+**Attribution:** SPATIALINK is collaborative work with Haeum Park (architecture). Company and student-team projects do not imply sole authorship. Individual contributions should be read alongside each project's documentation.
+
+---
+
+## Professional & Leadership Experience
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-**Research interests**
-
-- Intelligent wireless & heterogeneous networks
-- UAV-assisted communications and RF analysis
-- Embedded / autonomous systems
-- Distributed systems and edge intelligence
-- Network optimization and reproducible evaluation
-
-</td>
-<td width="50%" valign="top">
-
-**Engineering foundations**
-
-- C / C++ / Python · Linux
-- ROS 2 · PX4 · MAVLink · GNSS/RTK
-- UART · CAN · RS485 · telemetry interfaces
-- GIS · DEM · GeoPandas · Rasterio
-- FastAPI · PostgreSQL/PostGIS · React
-- PyTorch · CUDA · automated testing
-
-</td>
-</tr>
+<tr><td width="27%"><b>2026–Present</b></td><td><b>Senior Researcher · ToBeUnicorn</b><br/>Government-funded R&D, UAV/telemetry interfaces, geospatial and communication modeling, software integration, testing and technical documentation.</td></tr>
+<tr><td><b>2023–2025</b></td><td><b>Hardware Engineer · Raum System</b><br/>Circuit/PCB design, BOM and Gerber preparation, SMT/assembly support, hardware verification, embedded Linux/UART integration. Participated in KF-21 AESA-related hardware engineering activities.</td></tr>
+<tr><td><b>2026–Present</b></td><td><b>Founder & Lab Lead · PAICHAI NEXUS</b><br/>Interdisciplinary student R&D organization, engineering coordination, prototypes, academic projects and technical collaboration.</td></tr>
 </table>
 
-<sub>Research interests are not claims of established expertise. Tools reflect experience across projects, not uniform production proficiency.</sub>
-
 ---
 
-## 02 / Selected Engineering & Research
+## Awards & Honors · 2026
 
-### Autonomous systems · UAV verification
-
-| Project | Technical contribution | Verified scope |
+| Recognition | Project / activity | Result |
 |:--|:--|:--|
-| **[PX4 Fault-Aware Mission Verification](https://github.com/gxmzung/px4-fault-aware-mission-verification)** | C++20 mission-state model, command guards, telemetry health, deterministic fault injection | **71 test cases / 180 assertions** reported in repository; no PX4/SITL/flight validation |
-| **[VTOL Mission Systems](https://github.com/gxmzung/vtol-mission-systems)** | ROS 2 mission interfaces, telemetry safety, offline evidence recorder | Unit/CI and synthetic DDS tests; live PX4 integration unverified |
-| **[VTOL Autonomy Lab](https://github.com/gxmzung/vtol-autonomy-lab)** | Mission logic, failsafe scenarios and autonomy experiments | Research software; flight capability not claimed |
+| Future Career Exploration & Planning Program | **BioDockLab** | **최우수상** |
+| 4th Smart ICT Convergence Makerthon | **NEXUS NEST** | **최우수상** |
+| S.T.E.P. Startup Competition | **CampusCall** | **최우수상** |
+| Regional Community Problem-Solving & Social Venture Hackathon | Social venture project | **우수상** |
+| Career Development Roadmap Activity Report | Career planning | **우수상** |
+| Intelligent Innovation Idea Competition | Smart campus / city concept | **장려상** |
+| 2nd National University Student Social Enterprise Best Practice Competition | Social enterprise case | **장려상** |
 
-### Wireless · spatial systems · GPU experiments
+### Competition Milestones
 
-| Project | Technical contribution | Verified scope |
-|:--|:--|:--|
-| **[SPATIALINK](https://github.com/gxmzung/sitelink-scout)** | Interdisciplinary architecture × wireless project; ESP32 scanning, FastAPI/SQLite, React | Software prototype and synthetic E2E; on-site RF measurements pending |
-| **[AI GPU Optimization Lab](https://github.com/gxmzung/ai-gpu-lab)** | RTX 4060 / CUDA / PyTorch benchmarks; FP32, FP16 and BF16 experiments | Preliminary local benchmarks; not an AI inference or novel optimization claim |
-| **[BioDockLab](https://github.com/gxmzung/BioDockLab)** | Bio × AI exhibition workflow and prototype engineering | Competition-stage prototype; operational validation not claimed |
+- **24th Korea Robot Aircraft Competition (AAM Tech Challenge):** passed first-round technical review — not a final award.
+- **Korea Student UAM Olympiad:** qualified for final round; did not participate in finals.
+- **17th LH Land & Urban Technology Competition:** passed first screening; did not participate in second round.
 
-<sub>SPATIALINK is collaborative research with Haeum Park (architecture). Individual responsibilities and actual contributions are documented in its repository.</sub>
-
-### Additional public engineering work
-
-[Telemetry Packet Parser (C)](https://github.com/gxmzung/telemetry-packet-parser-c) ·
-[Field Diagnostics](https://github.com/gxmzung/fieldops-embedded-diagnostic-suite) ·
-[Drone/GCS Telemetry Uplink](https://github.com/gxmzung/drone-gcs-telemetry-uplink) ·
-[University Archive](https://github.com/gxmzung/University_Archive)
+<sub>Award labels use the Korean ranks reported in existing profile and CV records. Formal English event titles and award-certificate wording may be standardized against the original certificates.</sub>
 
 ---
 
-## 03 / Industry R&D
+## Technical Toolkit
 
-**ToBeUnicorn · Senior Researcher (2026–present)**
+| Domain | Technologies & methods |
+|:--|:--|
+| **Programming** | C, C++, Python, TypeScript, SQL |
+| **Embedded / Hardware** | Embedded Linux, ESP32, Arduino Mega 2560, UART, CAN, RS485, circuit/PCB design, SMT |
+| **Robotics / UAV** | ROS 2, PX4, MAVLink, MAVSDK, mission-state and fault models |
+| **Wireless / Positioning** | GNSS/RTK, NMEA, NTRIP, RTCM, LPWA, heterogeneous interfaces |
+| **GIS / RF** | DEM, GeoJSON, GeoPandas, Rasterio/GDAL, LOS, FSPL, Fresnel clearance, link budgets |
+| **Backend / Data** | FastAPI, Node.js, REST, WebSocket, SQLite, PostgreSQL/PostGIS |
+| **Frontend** | React, TypeScript, MapLibre GL JS |
+| **AI / Numerical** | PyTorch, CUDA, SciPy, scikit-learn |
+| **Engineering Operations** | Git/GitHub, Docker, CI, automated tests, Linux, AWS EC2, technical documentation |
 
-Work across disaster-response systems, embedded/telemetry interfaces, GNSS/RTK, GIS/terrain analysis, emergency communications, software integration, verification, and technical documentation. Related R&D also includes public-safety software planning and early-stage intelligent monitoring research.
-
-**Raum System · Hardware Engineer (2023–2025)**
-
-Experience in circuit and PCB engineering, BOM/Gerber preparation, SMT/assembly support, embedded hardware tests, and Linux/UART-based integration.
-
-**PAICHAI NEXUS · Founder & Lab Lead**
-
-Leading a student-led interdisciplinary engineering organization, coordinating research prototypes and collaboration across technical and nontechnical disciplines.
-
-> **Disclosure boundary:** Industrial projects are described only at a high level here. Company-owned source code, customer data, deployment details, and non-public test results are not presented as personal open-source assets. Public availability of a repository does not itself establish publication authorization.
+<sub>Applied or experimental use of a tool is not equivalent to production expertise or independently validated research.</sub>
 
 ---
 
-## 04 / How I Verify Engineering Work
+## Engineering & Research Methodology
 
 ```text
-Problem & constraints
-       ↓
-Prior work & counter-evidence
-       ↓
-Research question & hypothesis
-       ↓
-Requirements & interface contracts
-       ↓
-Design alternatives & baseline
-       ↓
+Problem & operational constraints
+             ↓
+Prior work + counter-evidence
+             ↓
+Research question / hypothesis
+             ↓
+Requirements / measurable KPI
+             ↓
+Architecture / interfaces / baseline
+             ↓
 Minimum implementation
-       ↓
-Failure injection & repeatable tests
-       ↓
-Measured results · limitations · next experiment
+             ↓
+Fault cases / automated tests
+             ↓
+Simulation / hardware / field evidence
+             ↓
+Results / limitations / next iteration
 ```
 
-| Evidence level | Meaning |
+| Verification level | What it actually establishes |
 |:--|:--|
-| **Design** | Architecture or proposed method; not necessarily implemented |
-| **Software tested** | Automated tests under documented software conditions |
-| **Simulation / synthetic** | Controlled models or generated inputs, not field measurements |
-| **Hardware verified** | Tested with identified physical equipment and recorded conditions |
-| **Field validated** | Tested in the intended environment with defined acceptance criteria |
+| **Design only** | Architecture or planned feature; not an implementation claim |
+| **Software verified** | Automated tests under documented inputs and environment |
+| **Simulation / synthetic** | Model or generated-data behavior, not field performance |
+| **Hardware verified** | Identified physical devices tested under recorded conditions |
+| **Field validated** | Measured results in intended operational conditions against acceptance criteria |
 
-I document negative results, test environments, baseline comparisons, and unresolved risks. **Passing tests is not equivalent to operational readiness.**
-
----
-
-## 05 / Education & Selected Recognition
-
-**B.S. Computer Engineering (in progress)** · Pai Chai University · 2026–present
-
-Selected 2026 activities include interdisciplinary engineering competitions, makerthon projects, research demonstrations, and student-led technical initiatives. Official award titles and ranks are maintained in the detailed CV and supporting records rather than inferred from repository names.
-
-**Research direction:** Strengthening mathematical foundations in wireless communications, RF propagation, network optimization, and distributed intelligence through independently reproducible studies.
+I prioritize reproducibility, traceable requirements, explicit failure handling, baseline comparison, negative-result reporting, and honest maturity boundaries.
 
 ---
 
-## 06 / GitHub & Contact
+## GitHub Activity
 
 <div align="center">
 
 <a href="https://github.com/gxmzung">
-  <img height="155" alt="GitHub activity statistics" src="https://github-stats-extended.vercel.app/api?username=gxmzung&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="GitHub contribution statistics" src="https://github-stats-extended.vercel.app/api?username=gxmzung&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
 </a>
+<a href="https://github.com/gxmzung?tab=repositories">
+  <img height="170" alt="Repository language statistics" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gxmzung&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</a>
+
+<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=gxmzung&theme=tokyonight&hide_border=true" />
 
 </div>
 
-<sub>Third-party GitHub statistics are unofficial; commits and language percentages do not measure research quality or proficiency.</sub>
-
-**GitHub:** [github.com/gxmzung](https://github.com/gxmzung)  
-**LinkedIn:** [youngjoon-gamjeong](https://www.linkedin.com/in/youngjoon-gamjeong/)  
-**Technical notes:** [youngjunlee.tistory.com](https://youngjunlee.tistory.com/)  
-**Curriculum Vitae:** Detailed CV available upon request; not published here without a separately reviewed public version.
+<sub>Contribution counts are not coding hours. Language proportions are not proficiency measures. Third-party statistics may be incomplete or delayed.</sub>
 
 ---
 
+## Curriculum Vitae & Contact
+
+- **Curriculum Vitae:** Detailed academic CV maintained separately; a public redacted version can be linked after review.
+- **GitHub:** [github.com/gxmzung](https://github.com/gxmzung)
+- **LinkedIn:** [YoungJoon Lee](https://www.linkedin.com/in/youngjoon-gamjeong/)
+- **Technical blog:** [youngjunlee.tistory.com](https://youngjunlee.tistory.com/)
+
 <div align="center">
 
-<sub>Engineering claims are scoped to available evidence. Collaborative work does not imply sole authorship. Last reviewed: 2026-12-20.</sub>
+---
+
+<sub>Engineering evidence over inflated claims · Individual and collaborative contributions distinguished · Updated December 2026</sub>
 
 </div>
