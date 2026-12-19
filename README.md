@@ -7,7 +7,7 @@
 **Computer Engineering @ Pai Chai University**  
 **Senior Researcher @ ToBeUnicorn · Founder & Lab Lead @ PAICHAI NEXUS**
 
-*From electronic circuits and embedded devices to networked autonomous systems — designing, integrating, and verifying the complete system.*
+*Bridging hardware, software, and communications through system design, integration, and verification..*
 
 [![GitHub](https://img.shields.io/badge/GitHub-gxmzung-181717?style=for-the-badge&logo=github)](https://github.com/gxmzung)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-YoungJoon_Lee-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/youngjoon-gamjeong/)
