@@ -110,7 +110,7 @@ Engineering work involving field equipment, UAV/GCS telemetry, GNSS/RTK, GIS, co
 
 <table>
 <tr><td width="27%"><b>2026–Present</b></td><td><b>Senior Researcher · ToBeUnicorn</b><br/>Government-funded R&D, UAV/telemetry interfaces, geospatial and communication modeling, software integration, testing and technical documentation.</td></tr>
-<tr><td><b>2023–2025</b></td><td><b>Hardware Engineer · Raum System</b><br/>Circuit/PCB design, BOM and Gerber preparation, SMT/assembly support, hardware verification, embedded Linux/UART integration. Participated in KF-21 AESA-related hardware engineering activities.</td></tr>
+<tr><td><b>2023–2025</b></td><td><b>Hardware Engineering</b><br/>Electronic circuit and PCB design, BOM/Gerber preparation, SMT and manufacturing support, hardware verification, and embedded interfaces, including KF-21 AESA-related electronic hardware work.</td></tr>
 <tr><td><b>2026–Present</b></td><td><b>Founder & Lab Lead · PAICHAI NEXUS</b><br/>Interdisciplinary student R&D organization, engineering coordination, prototypes, academic projects and technical collaboration.</td></tr>
 </table>
 
